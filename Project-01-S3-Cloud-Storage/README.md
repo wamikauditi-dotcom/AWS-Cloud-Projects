@@ -56,7 +56,7 @@ Successfully created and tested a private cloud storage system using Amazon S3.
 ## Project Screenshots
 
 ### 1. S3 Bucket Created
-![Bucket Created](./bucket-created.png)
+![Bucket Created](./bucket-created%20.png)
 
 ### 2. File Uploaded
 ![File Uploaded](./file%20uploaded.png)
