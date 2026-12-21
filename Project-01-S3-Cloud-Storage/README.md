@@ -56,16 +56,16 @@ Successfully created and tested a private cloud storage system using Amazon S3.
 ## Project Screenshots
 
 ### 1. S3 Bucket Created
-![Bucket Created](bucket-created.png)
+![Bucket Created](./bucket-created.png)
 
 ### 2. File Uploaded
-![File Uploaded](file-uploaded.png)
+![File Uploaded](./file-uploaded.png)
 
 ### 3. Security Settings
-![Security Settings](security-settings.png)
+![Security Settings](./security-settings.png)
 
 ### 4. Bucket Versioning
-![Versioning Enabled](versioning-enabled.png)
+![Versioning Enabled](./versioning-enabled.png)
 
 ### 5. Private Access Verification
-![Access Denied](access-denied.png)
+![Access Denied](./access-denied.png)
