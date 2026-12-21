@@ -52,3 +52,20 @@ Successfully created and tested a private cloud storage system using Amazon S3.
 - Explore S3 lifecycle policies.
 - Learn IAM-based access control.
 - Understand S3 storage costs and optimisation.
+
+## Project Screenshots
+
+### 1. S3 Bucket Created
+![Bucket Created](bucket-created.png)
+
+### 2. File Uploaded
+![File Uploaded](file-uploaded.png)
+
+### 3. Security Settings
+![Security Settings](security-settings.png)
+
+### 4. Bucket Versioning
+![Versioning Enabled](versioning-enabled.png)
+
+### 5. Private Access Verification
+![Access Denied](access-denied.png)
