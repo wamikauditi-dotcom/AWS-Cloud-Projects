@@ -65,7 +65,7 @@ Successfully created and tested a private cloud storage system using Amazon S3.
 ![Security Settings](./security-settings.png)
 
 ### 4. Bucket Versioning
-![Versioning Enabled](./versioning-enabled.png)
+![Versioning Enabled](./bucket-versioning.png)
 
 ### 5. Private Access Verification
 ![Access Denied](./access-denied.png)
