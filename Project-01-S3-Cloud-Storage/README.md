@@ -59,10 +59,10 @@ Successfully created and tested a private cloud storage system using Amazon S3.
 ![Bucket Created](./bucket-created.png)
 
 ### 2. File Uploaded
-![File Uploaded](./file-uploaded.png)
+![File Uploaded](./file%20uploaded.png)
 
 ### 3. Security Settings
-![Security Settings](./security-settings.png)
+![Security Settings](./security%20settings.png)
 
 ### 4. Bucket Versioning
 ![Versioning Enabled](./bucket%20versioning.png)
